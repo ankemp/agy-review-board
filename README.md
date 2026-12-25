@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This repository has been archived and moved to the [agy-plugins](https://github.com/ankemp/agy-plugins) monorepo.**
+> Ongoing development, releases, and installation instructions now live at [`ankemp/agy-plugins/plugins/agy-review-board`](https://github.com/ankemp/agy-plugins/tree/main/plugins/agy-review-board).
+
 # AGY Review Board
 
 Plan- and Swarm-aware local code review board for Google Antigravity.
